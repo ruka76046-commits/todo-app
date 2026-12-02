@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>サインイン - TODOアプリ</title>
+    <style>
+      body {
+        max-width: 400px;
+        margin: 3rem auto;
+        font-family: sans-serif;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+      label {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+      }
+      input,
+      button {
+        padding: 0.5rem;
+        font-size: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <form id="form-sign-in">
+      <h1>サインイン</h1>
+      <label>
+        <span>メールアドレス</span>
+        <input type="email" name="email" required />
+      </label>
+      <label>
+        <span>パスワード</span>
+        <input type="password" name="password" required />
+      </label>
+      <button type="submit">サインイン</button>
+    </form>
+    <p>
+      <a href="sign-up.html">アカウントをお持ちでない方はこちら（新規登録）</a>
+    </p>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
